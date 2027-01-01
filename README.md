@@ -15,6 +15,10 @@ Proyecto para recepción y seguimiento de radiosondas meteorológicas (globo son
 - Mapa/estado de sondas: `http://<IP-RPI>:8091`
 - Servicio: `sonde-web.service` (`/opt/sonde-web`)
 
+## Datos recogidos
+
+- [1 de enero de 2027](datos/2027-01-01/README.md): 57 tramas de la sonda Y3132571, con su contenido explicado.
+
 ## Licencia
 
 Uso restringido: prohibido el uso comercial y prohibido cualquier uso sin permiso expreso y por escrito del titular. Ver [LICENSE](LICENSE).
